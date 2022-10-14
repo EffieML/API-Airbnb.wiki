@@ -3,6 +3,7 @@
 API routes used to interact with the database.
 ## Database Schema
 Schema of the SQlite3 database.
+<img width="742" alt="airbnb_dbdiagram" src="https://user-images.githubusercontent.com/103289506/192065711-1e8f2cf6-e915-4a35-b844-23a305efd77e.png">
 ## Feature List
 Details on the app features.
 ## Redux Store Shape
