@@ -1,6 +1,7 @@
 # Welcome to the Staybnb (Airbnb clone) wiki!
 
-## [API Documentation]: https://github.com/EffieML/API-Airbnb/wiki/API-Documentation
+## API Documentation
+[API Documentation] (https://github.com/EffieML/API-Airbnb/wiki/API-Documentation)
 API routes used to interact with the database.
 ## Database Schema
 Schema of the SQlite3 database.
