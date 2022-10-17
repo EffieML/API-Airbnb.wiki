@@ -1,5 +1,6 @@
 # Welcome to the Staybnb (Airbnb clone) wiki!
 ***
+[API DOCUMENTATION] (https://github.com/EffieML/API-Airbnb/wiki/API-Documentation)
 [API Documentation] (https://github.com/EffieML/API-Airbnb/wiki/API-Documentation)
 API routes used to interact with the database.
 ***
